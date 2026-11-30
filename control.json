@@ -1,0 +1,17 @@
+{
+ "enabled": true,
+ "message": "",
+ "minVersion": 1,
+ "users": [
+  {
+   "name": "عبدالرحمن هاشم",
+   "active": true,
+   "created": "2026-11-27T08:05:53.028241Z",
+   "id": "c15ae11a7b8ba3da",
+   "salt": "kchKjeb0e9K6/tvi9UpJfw==",
+   "iv": "5PBqFq5839T/O06w",
+   "wrap": "rfQ45+PlZk5Ol8KZ8tQt/UEql2jvQwBIqoxC8uW39o/RMJBf6ohZfXept6juWatW",
+   "sup": "*"
+  }
+ ]
+}
