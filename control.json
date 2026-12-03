@@ -22,7 +22,17 @@
    "salt": "DlnIPV30kYPJDdz1NJiVWA==",
    "iv": "kwPf15t0Z2gyFMP5",
    "wrap": "bKjN20DpqA0axCtH9iwjnwweLTzZ3dO6ClVyahr9pjmKyeTHNV7ZKQZVtMU/jnTd"
+  },
+  {
+   "name": "حسام عبده",
+   "sup": "حمدي",
+   "active": true,
+   "created": "2026-12-03T09:01:22.847Z",
+   "id": "93973c285a013104",
+   "salt": "330m71vgduHbWnpvmK6jDQ==",
+   "iv": "yL3AAPIFceJ6P8wy",
+   "wrap": "ZQTMtxbaQd/JTLKY8pVDXeHOr031Y+XqXHn0THFXUDlUwvRi2649z4WeDBqLengw"
   }
  ],
- "updated": "2026-12-03T09:00:58.311Z"
+ "updated": "2026-12-03T09:01:22.847Z"
 }
