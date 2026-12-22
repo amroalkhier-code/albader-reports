@@ -52,7 +52,17 @@
    "salt": "o5Yf0095AIxGc3k40bAiXg==",
    "iv": "yAjnUuw/tufSMZLd",
    "wrap": "YC6u/elPganCIYK9tRFTEIGR36Kyj7uCtkoh/6TFzxlDDpqOoEYc+X0rNgqfn1+x"
+  },
+  {
+   "name": "عبد الرحمن خفاجى",
+   "sup": "عبد الرحمن خفاجى",
+   "active": true,
+   "created": "2026-12-22T09:38:17.636Z",
+   "id": "20c2177e75e6069f",
+   "salt": "8mIqIMXG2vbUDn1z4v+B1A==",
+   "iv": "mI0nO2j6Xm+SzXEx",
+   "wrap": "q51J74c2w7Ya9lB74dYW0eVgp8p5wjg5rRQrVoHdQPPjv3uIrb3O+HSak/InIvDh"
   }
  ],
- "updated": "2026-12-22T09:38:08.812Z"
+ "updated": "2026-12-22T09:38:17.636Z"
 }
