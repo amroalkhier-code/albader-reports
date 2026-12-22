@@ -32,7 +32,17 @@
    "salt": "330m71vgduHbWnpvmK6jDQ==",
    "iv": "yL3AAPIFceJ6P8wy",
    "wrap": "ZQTMtxbaQd/JTLKY8pVDXeHOr031Y+XqXHn0THFXUDlUwvRi2649z4WeDBqLengw"
+  },
+  {
+   "name": "هشام",
+   "sup": "هشام",
+   "active": true,
+   "created": "2026-12-22T08:25:00.387Z",
+   "id": "435ead0bb08273c8",
+   "salt": "Q6RFk+cKvwyC23Z9iVT1Nw==",
+   "iv": "8V7Fbp+PXeknSDu2",
+   "wrap": "NoZGAGcQx5RwNVtoEqgZ3UdttgE4uK7R47aJVbeGJ0K4rE2HZ4P/1B3jcEEOHrrb"
   }
  ],
- "updated": "2026-12-03T09:01:22.847Z"
+ "updated": "2026-12-22T08:25:00.388Z"
 }
