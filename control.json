@@ -82,7 +82,17 @@
    "salt": "3G/yPiC26RLkzal29mAtOw==",
    "iv": "kwcZBRhgWgHD8kEX",
    "wrap": "DepkbdujT34/EpSvnGDrWISymY3fKuawr83JnbeP/KBzA7k+2tg2pstVDsJFAvLC"
+  },
+  {
+   "name": "محمد حيدر",
+   "sup": "محمد حيدر",
+   "active": true,
+   "created": "2026-12-23T09:34:29.710Z",
+   "id": "289b0d8bdf23069c",
+   "salt": "9DxNDmlMEG0Ovtn9aa9OOg==",
+   "iv": "Hi8h9IQTCnNqIqiW",
+   "wrap": "vgg9ZqsIeyz9TVNQpvk/G+fs0DOvxMT7laLaplQ/Ak6v4OZ74G5TztxssE79xDkG"
   }
  ],
- "updated": "2026-12-22T09:48:22.864Z"
+ "updated": "2026-12-23T09:34:29.710Z"
 }
