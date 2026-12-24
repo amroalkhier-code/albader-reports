@@ -102,17 +102,7 @@
    "salt": "q2I4GwXs4+PZbYqIQrqwKw==",
    "iv": "xQsnU/wui8aFMVfq",
    "wrap": "V1OMOcA/+wJF4U0w+cHtDnaeiJCDKKxUQ6VmI3rzaWP3oQzdQhF3NshrAwcaa//s"
-  },
-  {
-   "name": "محمد فتحي",
-   "sup": "محمد فتحي",
-   "active": true,
-   "created": "2026-12-24T10:36:11.400Z",
-   "id": "cba3e082b22fa81a",
-   "salt": "4371iPZsSZMqmAX60a7v0w==",
-   "iv": "Maz6TuHZMJolo5Yo",
-   "wrap": "G8+GkAXO7B1Wzb69El/BvanbFGh4zT8+5Qn0/rUAG9zoTxkxtpuffkLCHciLuLmW"
   }
  ],
- "updated": "2026-12-24T10:36:11.400Z"
+ "updated": "2026-12-24T10:46:08.582Z"
 }
