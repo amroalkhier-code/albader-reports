@@ -92,7 +92,17 @@
    "salt": "9DxNDmlMEG0Ovtn9aa9OOg==",
    "iv": "Hi8h9IQTCnNqIqiW",
    "wrap": "vgg9ZqsIeyz9TVNQpvk/G+fs0DOvxMT7laLaplQ/Ak6v4OZ74G5TztxssE79xDkG"
+  },
+  {
+   "name": "حسام عبده",
+   "sup": "حسام عبده",
+   "active": true,
+   "created": "2026-12-24T10:14:06.518Z",
+   "id": "dc31bdff208d4a72",
+   "salt": "q2I4GwXs4+PZbYqIQrqwKw==",
+   "iv": "xQsnU/wui8aFMVfq",
+   "wrap": "V1OMOcA/+wJF4U0w+cHtDnaeiJCDKKxUQ6VmI3rzaWP3oQzdQhF3NshrAwcaa//s"
   }
  ],
- "updated": "2026-12-23T09:34:29.710Z"
+ "updated": "2026-12-24T10:14:06.518Z"
 }
