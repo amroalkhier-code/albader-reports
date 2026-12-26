@@ -122,7 +122,17 @@
    "salt": "oZYOjsmgaEh1s9Dh57QYKA==",
    "iv": "E9v0PY/VAo3NGP7w",
    "wrap": "1zeyDMKCZjAlTdHP93hUhSAZyL2bDC2f7j1WG3x7HIrIM1fbJLa+D+6JG5V+HlqX"
+  },
+  {
+   "name": "مصطفى",
+   "sup": "مصطفى",
+   "active": true,
+   "created": "2026-12-26T11:06:15.170Z",
+   "id": "6517c4f6946c8180",
+   "salt": "Ax6O8s7XrsI+PNOpAIS8kQ==",
+   "iv": "OebZ9/w2aWvGen7+",
+   "wrap": "/yCs9G2Ipi+knMtGqeLHgnCJxmHEhKzjvr2LIaWupQLSeb/3yztIUzjePI9wgiWM"
   }
  ],
- "updated": "2026-12-24T11:48:38.176Z"
+ "updated": "2026-12-26T11:06:15.170Z"
 }
