@@ -142,7 +142,17 @@
    "salt": "OwLJoR/PS6uAoZAcCkqI+w==",
    "iv": "sfRhfS0S+JZZIOdW",
    "wrap": "K7VpxhogZXfLdTs8gJ8YiqlXsDEb2UaDJViY8XvBfvPZkDg/Q9Nb6jTLfQxXPDJZ"
+  },
+  {
+   "name": "وهدان",
+   "sup": "وهدان",
+   "active": true,
+   "created": "2026-12-31T11:53:47.663Z",
+   "id": "f12b7b75f5e54a26",
+   "salt": "PeVxpI1ZMUPxaw49/o2oUg==",
+   "iv": "dsYRr1gLc0D5XhI2",
+   "wrap": "XfLdRso9ypZJ0wSXiddYqTi66iJzyNxGDDC/x6LUX3UlYIKEkeF4l6cme+4/b27X"
   }
  ],
- "updated": "2026-12-31T11:51:04.041Z"
+ "updated": "2026-12-31T11:53:47.663Z"
 }
