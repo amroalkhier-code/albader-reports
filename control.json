@@ -162,7 +162,17 @@
    "salt": "dkhK0gOC2zCe4+3UBo5Cjg==",
    "iv": "W7DBjN+4XbjaIKdT",
    "wrap": "SwnXlb/M9FHxvwBPyChrZyaLIpBOREE+QmUfQfgnGhvH3d9V0g9wN+uyydDBjAhU"
+  },
+  {
+   "name": "محمد رمضان",
+   "sup": "محمد رمضان",
+   "active": true,
+   "created": "2027-01-02T08:31:22.698Z",
+   "id": "605bfe57c057c457",
+   "salt": "5Tm7jv5xpngYOBtTczPvaQ==",
+   "iv": "Sf/8MhAnry34NVVN",
+   "wrap": "Y9Pmla6nIYRBJHmpmEyR2x8PIbTz8jUEquVyPqWTlDXvVoSLWeqQtjMYgYn+/jWl"
   }
  ],
- "updated": "2027-01-02T08:30:36.234Z"
+ "updated": "2027-01-02T08:31:22.698Z"
 }
