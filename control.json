@@ -152,7 +152,17 @@
    "salt": "PeVxpI1ZMUPxaw49/o2oUg==",
    "iv": "dsYRr1gLc0D5XhI2",
    "wrap": "XfLdRso9ypZJ0wSXiddYqTi66iJzyNxGDDC/x6LUX3UlYIKEkeF4l6cme+4/b27X"
+  },
+  {
+   "name": "حمدي",
+   "sup": "حمدي",
+   "active": true,
+   "created": "2027-01-02T08:30:36.234Z",
+   "id": "a7d806ffc84824b8",
+   "salt": "dkhK0gOC2zCe4+3UBo5Cjg==",
+   "iv": "W7DBjN+4XbjaIKdT",
+   "wrap": "SwnXlb/M9FHxvwBPyChrZyaLIpBOREE+QmUfQfgnGhvH3d9V0g9wN+uyydDBjAhU"
   }
  ],
- "updated": "2026-12-31T18:52:23.770Z"
+ "updated": "2027-01-02T08:30:36.234Z"
 }
